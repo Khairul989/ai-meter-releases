@@ -619,6 +619,16 @@
       "status": "shipped",
       "answer": "If your Codex accounts both say Hidden, go to AIMeter → Settings → Appearance → Interface and turn off Hide Personal Information. The Accounts table then shows the account names and shortened emails so you can tell your work and personal accounts apart.",
       "shippedIn": "2.83.0"
+    },
+    {
+      "type": "feedback",
+      "slug": "codex-folder-rules-guide",
+      "date": "2026-12-10",
+      "issue": 553,
+      "quote": "i don't understand the codex folder rules, can we have a brief tutorial? i dunno what it is for and how it works and how to use it",
+      "status": "shipped",
+      "answer": "Folder rules let one project use only certain Codex accounts. Open Codex → Routing, choose Add Folder…, pick the folder, then choose which accounts answer there and in what order. When you run codex from a terminal inside that folder, it uses only those accounts and moves to the next one when one runs out. Everything else (other folders, the Codex app and claudex) keeps using your Default list. Check a Folder… shows which accounts a folder would use, and open a new terminal after adding a rule.",
+      "shippedIn": "2.85.0"
     }
   ]
 }
