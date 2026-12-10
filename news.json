@@ -629,6 +629,16 @@
       "status": "shipped",
       "answer": "Folder rules let one project use only certain Codex accounts. Open Codex → Routing, choose Add Folder…, pick the folder, then choose which accounts answer there and in what order. When you run codex from a terminal inside that folder, it uses only those accounts and moves to the next one when one runs out. Everything else (other folders, the Codex app and claudex) keeps using your Default list. Check a Folder… shows which accounts a folder would use, and open a new terminal after adding a rule.",
       "shippedIn": "2.85.0"
+    },
+    {
+      "type": "feedback",
+      "slug": "codex-usage-limit-failover",
+      "date": "2026-12-10",
+      "issue": 564,
+      "quote": "i see errors where it shows unable to pool or smtg like that, and then i need to manually change the preferred account to switch to that quota for usage",
+      "status": "shipped",
+      "answer": "Fixed in AIMeter 2.85.2. When a Codex account hit its usage limit partway through a session, AIMeter passed Codex's \"usage limit reached\" error straight through and kept using that account, so you had to change Preferred by hand. Now AIMeter marks the account as out of quota until it resets and sends your next request to the next account in your list, in the Codex app as well as the codex command. If it still gets stuck while another account has quota, send a new report from the app with a screenshot.",
+      "shippedIn": "2.85.2"
     }
   ]
 }
